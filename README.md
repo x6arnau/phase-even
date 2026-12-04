@@ -2,7 +2,7 @@
 
 > _Read the hidden rhythm of your days._
 
-Phase is an arcane biorhythm reader for Even Realities Glasses glasses. It computes the three classic sine-wave cycles — Physical (23 days), Emotional (28 days), and Intellectual (33 days) — from your birth date and displays them as a real-time HUD on your glasses and as a polished phone UI.
+Phase is an arcane biorhythm reader for Even Realities G2 glasses. It computes the three classic sine-wave cycles — Physical (23 days), Emotional (28 days), and Intellectual (33 days) — from your birth date and displays them as a real-time HUD on your glasses and as a polished phone UI.
 
 The app is upfront about its roots: biorhythm theory is **pseudoscience** with no empirical support. Phase treats it as historical folklore — a playful, atmospheric way to frame your day, not a medical or scientific tool.
 
